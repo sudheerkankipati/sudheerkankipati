@@ -1,6 +1,3 @@
-Here is a complete, copy-pasteable modern **GitHub Profile `README.md**` tailored to your resume.
-
----
 
 ```markdown
 # Hi there, I'm Sudheer Kankipati 👋
